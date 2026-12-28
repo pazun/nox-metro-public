@@ -18,7 +18,11 @@ await build({
 });
 cpSync(join(root, 'server/migrations'), join(out, 'server/migrations'), { recursive: true });
 cpSync(join(root, 'dist'), join(out, 'dist'), { recursive: true });
-for (const d of ['catalog.json', 'networks', 'geometry', 'layouts', 'timetables', 'LICENSE.md']) cpSync(join(root, 'data', d), join(out, 'data', d), { recursive: true });
+for (const d of ['catalog.json', 'networks', 'geometry', 'layouts', 'LICENSE.md']) cpSync(join(root, 'data', d), join(out, 'data', d), { recursive: true });
+// A licensed timetable is optional, and an empty directory does not survive git clone.
+const timetableDir = join(root, 'data/timetables'), timetableOut = join(out, 'data/timetables');
+if (existsSync(timetableDir)) cpSync(timetableDir, timetableOut, { recursive: true });
+else mkdirSync(timetableOut, { recursive: true });
 for (const f of ['LICENSE', '.env.example']) if (existsSync(join(root, f))) cpSync(join(root, f), join(out, f));
 let commit = process.env.NOX_COMMIT ?? ''; if (!commit) try { commit = execFileSync('git', ['rev-parse', '--short', 'HEAD'], { cwd: root, encoding: 'utf8' }).trim(); } catch { /* not a checkout */ }
 const { version } = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));
