@@ -1,0 +1,23 @@
+# A user service: ~/.config/systemd/user/nox-metro.service. It needs no root and touches nothing outside ~/nox-metro.
+[Unit]
+Description=Nox Metro
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/nox-metro/current
+Environment=HOST=127.0.0.1 PORT=8790 NODE_ENV=production MALLOC_ARENA_MAX=2 UV_THREADPOOL_SIZE=2
+Environment=NOX_DB=%h/nox-metro/shared/nox-metro.sqlite
+EnvironmentFile=-%h/nox-metro/shared/env
+ExecStart=%h/nox-metro/node/bin/node --disable-warning=ExperimentalWarning --max-old-space-size=96 --max-semi-space-size=1 --optimize-for-size --single-threaded-gc server/index.js
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=12
+Nice=5
+MemoryHigh=200M
+MemoryMax=300M
+TasksMax=64
+NoNewPrivileges=true
+UMask=0077
+
+[Install]
+WantedBy=default.target

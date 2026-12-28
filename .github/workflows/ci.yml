@@ -1,0 +1,50 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        task: [typecheck, lint, test, 'data:validate', build]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run ${{ matrix.task }}
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - run: npm run e2e
+  # The image that would be deployed must build, start with the same limits as in production and answer.
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: NOX_COMMIT=${GITHUB_SHA::7} docker compose up -d --build
+      - name: Wait until it is healthy
+        run: |
+          for i in $(seq 1 60); do s=$(docker inspect -f '{{.State.Health.Status}}' nox-metro); [ "$s" = healthy ] && break; sleep 2; done
+          [ "$s" = healthy ]
+          curl -fsS http://127.0.0.1:8787/api/health; curl -fsS http://127.0.0.1:8787/api/networks/seville | grep -q Ciudad
+          [ "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8787/api/admin/networks)" = 401 ]
+      - run: docker compose down -v
+        if: always()

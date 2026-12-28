@@ -1,0 +1,10 @@
+[Unit]
+Description=Copy the Nox Metro database
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/nox-metro/current
+Environment=NOX_DB=%h/nox-metro/shared/nox-metro.sqlite NOX_BACKUPS=%h/nox-metro/backups
+ExecStart=%h/nox-metro/node/bin/node --disable-warning=ExperimentalWarning server/backup.js --keep 7
+Nice=15
+UMask=0077

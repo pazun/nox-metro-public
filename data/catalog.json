@@ -1,0 +1,2375 @@
+[
+  {
+    "id": "abuja",
+    "city": {
+      "local": "Abuja",
+      "en": "Abuja",
+      "zh": "阿布贾",
+      "es": "Abuya",
+      "uk": "Абуджа",
+      "am": "አቡጃ",
+      "ar": "أبوجا",
+      "az": "Abuca",
+      "el": "Αμπούτζα",
+      "fa": "آبوجا",
+      "he": "אבוג'ה",
+      "hi": "अबुजा",
+      "hy": "Աբուջա",
+      "ja": "アブジャ",
+      "ka": "აბუჯა",
+      "kk": "Абуджа",
+      "ko": "아부자",
+      "pl": "Abudża",
+      "ru": "Абуджа",
+      "th": "อาบูจา"
+    },
+    "country": "NG",
+    "names": {
+      "local": "Abuja light rail"
+    },
+    "aliases": [],
+    "center": [
+      7.35463,
+      9.06112
+    ],
+    "modes": [
+      "light_rail"
+    ],
+    "colors": [
+      "#0000ff",
+      "#ffff00"
+    ],
+    "operators": [
+      "Abuja Rail Mass Transit"
+    ],
+    "counts": {
+      "lines": 2,
+      "stations": 12,
+      "interchanges": 1,
+      "services": 4
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "2 of 2 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "12 of 12 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 2
+    }
+  },
+  {
+    "id": "addis-ababa",
+    "city": {
+      "local": "አዲስ አበባ",
+      "en": "Addis Ababa",
+      "th": "อาดดิสอาบาบา",
+      "uk": "Аддис-Абеба",
+      "zh": "亚的斯亚贝巴",
+      "pl": "Addis Abeba",
+      "ru": "Аддис-Абеба",
+      "ar": "أديس أبابا",
+      "az": "Əddis-Əbəbə",
+      "de": "Addis Abeba",
+      "el": "Αντίς Αμπέμπα",
+      "es": "Adís Abeba",
+      "fa": "آدیس آبابا",
+      "fr": "Addis-Abeba",
+      "he": "אדיס אבבה",
+      "hi": "अदीस अबाबा",
+      "hu": "Addisz-Abeba",
+      "hy": "Ադիս Աբեբա",
+      "it": "Addis Abeba",
+      "ja": "アディスアベバ",
+      "ka": "ადის-აბება",
+      "kk": "Аддис-Абеба",
+      "ko": "아디스아바바",
+      "nb": "Addis Abeba",
+      "nl": "Addis Abeba",
+      "pt": "Adis Abeba",
+      "ro": "Addis Abeba"
+    },
+    "country": "ET",
+    "names": {
+      "local": "Addis Ababa light rail"
+    },
+    "aliases": [],
+    "center": [
+      38.77376,
+      9.00705
+    ],
+    "modes": [
+      "light_rail"
+    ],
+    "colors": [
+      "#008000",
+      "#0000ff"
+    ],
+    "operators": [
+      "Ethiopian Railway Corporation"
+    ],
+    "counts": {
+      "lines": 2,
+      "stations": 39,
+      "interchanges": 5,
+      "services": 4
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "2 of 2 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "39 of 39 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 2
+    }
+  },
+  {
+    "id": "buffalo",
+    "city": {
+      "local": "Buffalo",
+      "en": "Buffalo",
+      "ja": "バッファロー",
+      "es": "Búfalo",
+      "ka": "ბუფალო",
+      "fa": "بوفالو",
+      "uk": "Баффало",
+      "zh": "布法罗",
+      "ar": "بوفالو",
+      "el": "Μπάφαλο",
+      "ru": "Буффало",
+      "he": "באפלו",
+      "ko": "버펄로",
+      "hi": "बफ़ेलो",
+      "hy": "Բուֆֆալո",
+      "th": "บัฟฟาโล"
+    },
+    "country": "US",
+    "names": {
+      "local": "Buffalo light rail"
+    },
+    "aliases": [],
+    "center": [
+      -78.86084,
+      42.90718
+    ],
+    "modes": [
+      "light_rail"
+    ],
+    "colors": [
+      "#004990"
+    ],
+    "operators": [
+      "Niagara Frontier Transportation Authority"
+    ],
+    "counts": {
+      "lines": 1,
+      "stations": 14,
+      "interchanges": 0,
+      "services": 2
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "1 of 1 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "10 of 14 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 1
+    }
+  },
+  {
+    "id": "cadiz",
+    "city": {
+      "local": "Cádiz",
+      "en": "Cádiz",
+      "it": "Cadice",
+      "ja": "カディス",
+      "ru": "Кадис",
+      "th": "กาดิซ",
+      "zh": "加的斯",
+      "fr": "Cadix",
+      "am": "ካዲዝ",
+      "ar": "قادس",
+      "az": "Kadis",
+      "el": "Κάδιθ",
+      "fa": "کادیس",
+      "he": "קדיס",
+      "hy": "Կադիս",
+      "ka": "კადისი",
+      "ko": "카디스",
+      "pl": "Kadyks",
+      "pt": "Cádis",
+      "uk": "Кадіс",
+      "hi": "कादिस"
+    },
+    "country": "ES",
+    "names": {
+      "local": "Cádiz light rail"
+    },
+    "aliases": [],
+    "center": [
+      -6.19367,
+      36.49435
+    ],
+    "modes": [
+      "commuter",
+      "light_rail"
+    ],
+    "colors": [
+      "#ff061d",
+      "#7bb932"
+    ],
+    "operators": [
+      "Renfe"
+    ],
+    "counts": {
+      "lines": 3,
+      "stations": 30,
+      "interchanges": 7,
+      "services": 8
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "3 of 3 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "13 of 30 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 3
+    }
+  },
+  {
+    "id": "cape-town",
+    "city": {
+      "local": "Cape Town",
+      "en": "Cape Town",
+      "zh": "开普敦",
+      "he": "קייפטאון",
+      "es": "Ciudad del Cabo",
+      "fr": "Le Cap",
+      "de": "Kapstadt",
+      "ru": "Кейптаун",
+      "hu": "Fokváros",
+      "hy": "Քեյփթաուն",
+      "nl": "Kaapstad",
+      "uk": "Кейптаун",
+      "ja": "ケープタウン",
+      "am": "ኬፕ ታውን",
+      "ar": "كيب تاون",
+      "az": "Keyptaun",
+      "el": "Κέιπ Τάουν",
+      "fa": "کیپتاون",
+      "hi": "केप टाउन",
+      "it": "Città del Capo",
+      "ka": "კეიპტაუნი",
+      "kk": "Кейптаун",
+      "ko": "케이프타운",
+      "pl": "Kapsztad",
+      "pt": "Cidade do Cabo",
+      "th": "เคปทาวน์",
+      "tr": "Kap Şehri"
+    },
+    "country": "ZA",
+    "names": {
+      "local": "Cape Town suburban rail"
+    },
+    "aliases": [],
+    "center": [
+      18.66626,
+      -33.89047
+    ],
+    "modes": [
+      "commuter"
+    ],
+    "colors": [
+      "#cf2272",
+      "#8c493a",
+      "#33bef3",
+      "#99d420",
+      "#f3c847",
+      "#00a650",
+      "#ed1c24"
+    ],
+    "operators": [
+      "Metrorail"
+    ],
+    "counts": {
+      "lines": 7,
+      "stations": 125,
+      "interchanges": 36,
+      "services": 30
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "7 of 7 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "118 of 125 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 7
+    }
+  },
+  {
+    "id": "cochabamba",
+    "city": {
+      "local": "Cochabamba",
+      "en": "Cochabamba",
+      "ar": "كوتشابامبا",
+      "az": "Koçabamba",
+      "el": "Κοτσαμπάμπα",
+      "fa": "کوچابامبا",
+      "he": "קוצ'במבה",
+      "hi": "कोचाबाम्बा",
+      "hy": "Կոչաբամբա",
+      "ja": "コチャバンバ",
+      "ka": "კოჩაბამბა",
+      "ko": "코차밤바",
+      "ru": "Кочабамба",
+      "th": "โกชาบัมบา",
+      "uk": "Кочабамба",
+      "zh": "科恰班巴"
+    },
+    "country": "BO",
+    "names": {
+      "local": "Cochabamba light rail"
+    },
+    "aliases": [],
+    "center": [
+      -66.22228,
+      -17.42088
+    ],
+    "modes": [
+      "light_rail"
+    ],
+    "colors": [
+      "#ffff00",
+      "#ff0000",
+      "#008000"
+    ],
+    "operators": [
+      "Operadora del Tren Metropolitano de Cochabamba - Mi Tren"
+    ],
+    "counts": {
+      "lines": 3,
+      "stations": 36,
+      "interchanges": 4,
+      "services": 6
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "3 of 3 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 3
+    }
+  },
+  {
+    "id": "dakar",
+    "city": {
+      "local": "Dakar",
+      "en": "Dakar",
+      "he": "דקר",
+      "ru": "Дакар",
+      "fa": "داکار",
+      "uk": "Дакар",
+      "am": "ዳካር",
+      "ar": "دكار",
+      "el": "Ντακάρ",
+      "hi": "डाकार",
+      "hy": "Դակար",
+      "ja": "ダカール",
+      "ka": "დაკარი",
+      "kk": "Дакар",
+      "ko": "다카르",
+      "pt": "Dacar",
+      "th": "ดาการ์",
+      "zh": "達喀爾"
+    },
+    "country": "SN",
+    "names": {
+      "local": "Dakar suburban rail"
+    },
+    "aliases": [],
+    "center": [
+      -17.32992,
+      14.72258
+    ],
+    "modes": [
+      "commuter"
+    ],
+    "colors": [
+      "#664827"
+    ],
+    "operators": [
+      "Train Express Régional"
+    ],
+    "counts": {
+      "lines": 1,
+      "stations": 14,
+      "interchanges": 0,
+      "services": 2
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "1 of 1 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "5 of 14 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 1
+    }
+  },
+  {
+    "id": "durban",
+    "city": {
+      "local": "Durban",
+      "en": "Durban",
+      "he": "דרבן",
+      "ru": "Дурбан",
+      "zh": "德班",
+      "ja": "ダーバン",
+      "ar": "ديربان",
+      "bn": "ডারবান",
+      "el": "Ντέρμπαν",
+      "fa": "دوربان",
+      "hi": "डर्बन",
+      "hy": "Դուրբան",
+      "ka": "დურბანი",
+      "kk": "Дурбан",
+      "ko": "더반",
+      "uk": "Дурбан"
+    },
+    "country": "ZA",
+    "names": {
+      "local": "Durban suburban rail"
+    },
+    "aliases": [],
+    "center": [
+      30.94069,
+      -29.8531
+    ],
+    "modes": [
+      "commuter"
+    ],
+    "colors": [
+      "#f9cc3e",
+      "#ee1d23",
+      "#00baf1",
+      "#90268f",
+      "#6e2527",
+      "#0072bc",
+      "#00652e",
+      "#a6ce39"
+    ],
+    "operators": [
+      "PRASA"
+    ],
+    "counts": {
+      "lines": 8,
+      "stations": 101,
+      "interchanges": 23,
+      "services": 16
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "8 of 8 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "101 of 101 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 8
+    }
+  },
+  {
+    "id": "gaziantep",
+    "city": {
+      "local": "Gaziantep",
+      "en": "Gaziantep",
+      "ko": "가지안테프",
+      "hi": "ग़ाज़ियांतेप",
+      "ja": "ガズィアンテプ",
+      "zh": "加濟安泰普",
+      "ru": "Газиантеп",
+      "hy": "Այնթապ",
+      "uk": "Газіантеп",
+      "he": "גזיאנטפ",
+      "ka": "გაზიანთეფი",
+      "pt": "Gaziantepe",
+      "el": "Γκαζιαντέπ",
+      "ar": "عين تاب",
+      "bn": "গাজিয়ানতেপ",
+      "fa": "غازی عینتاب",
+      "kk": "Газиантеп"
+    },
+    "country": "TR",
+    "names": {
+      "local": "Gaziantep suburban rail"
+    },
+    "aliases": [],
+    "center": [
+      37.38098,
+      37.1059
+    ],
+    "modes": [
+      "commuter"
+    ],
+    "colors": [
+      "#fdda24"
+    ],
+    "operators": [
+      "TCDD Taşımacılık"
+    ],
+    "counts": {
+      "lines": 1,
+      "stations": 16,
+      "interchanges": 0,
+      "services": 2
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "1 of 1 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "16 of 16 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 1
+    }
+  },
+  {
+    "id": "johannesburg",
+    "city": {
+      "local": "Johannesburg",
+      "en": "Johannesburg",
+      "bn": "জোহানেসবার্গ",
+      "el": "Γιοχάνεσμπουργκ",
+      "es": "Johannesburgo",
+      "fr": "Johannesbourg",
+      "hi": "जोहानिसबर्ग",
+      "hy": "Յոհաննեսբուրգ",
+      "ja": "ヨハネスブルグ",
+      "ka": "იოჰანესბურგი",
+      "kk": "Йоханнесбург",
+      "ko": "요하네스버그",
+      "pt": "Joanesburgo",
+      "he": "יוהנסבורג",
+      "fa": "ژوهانسبورگ",
+      "ru": "Йоханнесбург",
+      "uk": "Йоганнесбург",
+      "ar": "جوهانسبرغ",
+      "zh": "约翰内斯堡"
+    },
+    "country": "ZA",
+    "names": {
+      "local": "Johannesburg suburban rail"
+    },
+    "aliases": [],
+    "center": [
+      28.14636,
+      -26.01462
+    ],
+    "modes": [
+      "commuter"
+    ],
+    "colors": [
+      "#9d8b57",
+      "#0000ff",
+      "#ff0000"
+    ],
+    "operators": [
+      "Bombela Consession"
+    ],
+    "counts": {
+      "lines": 3,
+      "stations": 10,
+      "interchanges": 2,
+      "services": 6
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "3 of 3 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "2 of 10 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 3
+    }
+  },
+  {
+    "id": "juazeiro-do-norte",
+    "city": {
+      "local": "Juazeiro do Norte",
+      "en": "Juazeiro do Norte",
+      "ru": "Жуазейру-ду-Норти",
+      "ar": "جوازيرو دو نورتي",
+      "bn": "জুয়াজিরো দো নরটে",
+      "el": "Τζουαζέιρο ντο Νόρτε",
+      "he": "ז'ואזיירו דו נורטה",
+      "hi": "जुआजीरो दो नोर्त",
+      "ja": "ジュアゼイロ・ドゥ・ノルチェ",
+      "ka": "ჟუაზეირუ-დუ-ნორტი",
+      "kk": "Жуазейру-ду-Норти",
+      "ko": "주아제이루두노르테",
+      "uk": "Жуазейру-ду-Норті",
+      "zh": "北茹阿澤魯"
+    },
+    "country": "BR",
+    "names": {
+      "local": "Juazeiro do Norte light rail"
+    },
+    "aliases": [],
+    "center": [
+      -39.3523,
+      -7.21959
+    ],
+    "modes": [
+      "light_rail"
+    ],
+    "colors": [
+      "#008000"
+    ],
+    "operators": [
+      "Companhia Cearense de Transportes Metropolitanos"
+    ],
+    "counts": {
+      "lines": 1,
+      "stations": 9,
+      "interchanges": 0,
+      "services": 2
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "1 of 1 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "9 of 9 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 1
+    }
+  },
+  {
+    "id": "kamakura",
+    "city": {
+      "local": "鎌倉市",
+      "en": "Kamakura",
+      "zh": "镰仓市",
+      "ka": "კამაკურა",
+      "ar": "كاماكورا، كاناغاوا",
+      "bn": "কামাকুরা",
+      "el": "Καμακούρα",
+      "fa": "کاماکورا، کاناگاوا",
+      "he": "קמקורה",
+      "hi": "कामाकुरा",
+      "ko": "가마쿠라시",
+      "ru": "Камакура",
+      "uk": "Камакура"
+    },
+    "country": "JP",
+    "names": {
+      "local": "Kamakura monorail"
+    },
+    "aliases": [],
+    "center": [
+      139.51022,
+      35.32887
+    ],
+    "modes": [
+      "monorail"
+    ],
+    "colors": [
+      "#ff0000"
+    ],
+    "operators": [
+      "Shonan Monorail"
+    ],
+    "counts": {
+      "lines": 1,
+      "stations": 8,
+      "interchanges": 0,
+      "services": 2
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "1 of 1 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "4 of 8 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 1
+    }
+  },
+  {
+    "id": "kitakyushu",
+    "city": {
+      "local": "北九州市",
+      "en": "Kitakyushu",
+      "ar": "كيتاكيوشو",
+      "bn": "কিতাকিয়ুশু",
+      "de": "Kitakyūshū",
+      "el": "Κιτακιούσου",
+      "es": "Kitakyūshū",
+      "fa": "کیتاکیوشو، فوکوئوکا",
+      "fi": "Kitakyūshū",
+      "fr": "Kitakyūshū",
+      "he": "קיטאקיושו",
+      "hi": "किताक्यूशू",
+      "hy": "Կիտակյուսյու",
+      "id": "Kitakyūshū",
+      "it": "Kitakyūshū",
+      "ko": "기타큐슈시",
+      "ms": "Kitakyūshū",
+      "pl": "Kitakiusiu",
+      "ru": "Китакюсю",
+      "uk": "Кітакюсю",
+      "vi": "Kitakyūshū",
+      "zh": "北九州市"
+    },
+    "country": "JP",
+    "names": {
+      "local": "Kitakyushu monorail"
+    },
+    "aliases": [],
+    "center": [
+      130.87628,
+      33.85182
+    ],
+    "modes": [
+      "monorail"
+    ],
+    "colors": [
+      "#3333ff"
+    ],
+    "operators": [
+      "Kitakyushu Urban Monorail"
+    ],
+    "counts": {
+      "lines": 1,
+      "stations": 13,
+      "interchanges": 0,
+      "services": 2
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "1 of 1 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 1
+    }
+  },
+  {
+    "id": "las-vegas",
+    "city": {
+      "local": "Las Vegas",
+      "en": "Las Vegas",
+      "ur": "لاس ویگاس",
+      "zh": "拉斯维加斯",
+      "ja": "ラスベガス",
+      "ru": "Лас-Вегас",
+      "uk": "Лас-Вегас",
+      "ar": "لاس فيغاس",
+      "be": "Лас-Вегас",
+      "el": "Λας Βέγκας",
+      "fa": "لاسوگاس",
+      "he": "לאס וגאס",
+      "hi": "लास वेगास",
+      "hy": "Լաս Վեգաս",
+      "ka": "ლას-ვეგასი",
+      "kk": "Лас Вегас",
+      "ko": "라스베이거스"
+    },
+    "country": "US",
+    "names": {
+      "local": "Las Vegas monorail"
+    },
+    "aliases": [],
+    "center": [
+      -115.16204,
+      36.12265
+    ],
+    "modes": [
+      "monorail"
+    ],
+    "colors": [
+      "#133d8c"
+    ],
+    "operators": [
+      "Las Vegas Monorail Company"
+    ],
+    "counts": {
+      "lines": 1,
+      "stations": 7,
+      "interchanges": 0,
+      "services": 2
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "1 of 1 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "3 of 7 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 1
+    }
+  },
+  {
+    "id": "maceio",
+    "city": {
+      "local": "Maceió",
+      "en": "Maceió",
+      "ar": "ماسايو",
+      "be": "Масеё",
+      "el": "Μασεϊό",
+      "fa": "ماسیو",
+      "he": "מסייאו",
+      "hi": "मासिओ",
+      "hy": "Մասեյո",
+      "ja": "マセイオ",
+      "ka": "მასეიო",
+      "kk": "Масейо",
+      "ko": "마세이오",
+      "ru": "Масейо",
+      "uk": "Масейо",
+      "ur": "میسیو",
+      "zh": "马塞约"
+    },
+    "country": "BR",
+    "names": {
+      "local": "Maceió light rail"
+    },
+    "aliases": [],
+    "center": [
+      -35.79099,
+      -9.58777
+    ],
+    "modes": [
+      "light_rail"
+    ],
+    "colors": [
+      "#1a5ba3",
+      "#78b942"
+    ],
+    "operators": [
+      "CBTU Maceió"
+    ],
+    "counts": {
+      "lines": 2,
+      "stations": 15,
+      "interchanges": 0,
+      "services": 4
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "2 of 2 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "15 of 15 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 2
+    }
+  },
+  {
+    "id": "matsuyama",
+    "city": {
+      "local": "松山市",
+      "en": "Matsuyama",
+      "uk": "Мацуяма",
+      "ru": "Мацуяма",
+      "ar": "ماتسوياما",
+      "be": "Мацуяма",
+      "el": "Ματσουγιάμα",
+      "fa": "ماتسویاما، اهیمه",
+      "he": "מצויאמה",
+      "hi": "मात्सुयामा",
+      "hy": "Մացույամա",
+      "ko": "마쓰야마시",
+      "ur": "ماتسویاما، اہیمے",
+      "zh": "松山市",
+      "ka": "მაცუიამა"
+    },
+    "country": "JP",
+    "names": {
+      "local": "Matsuyama suburban rail"
+    },
+    "aliases": [],
+    "center": [
+      132.76752,
+      33.81774
+    ],
+    "modes": [
+      "commuter"
+    ],
+    "colors": [
+      "#8bc63e",
+      "#00baf1",
+      "#f36e21"
+    ],
+    "operators": [
+      "Iyo Railway"
+    ],
+    "counts": {
+      "lines": 3,
+      "stations": 35,
+      "interchanges": 1,
+      "services": 6
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "3 of 3 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "33 of 35 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 3
+    }
+  },
+  {
+    "id": "mendoza",
+    "city": {
+      "local": "Mendoza",
+      "en": "Mendoza",
+      "ru": "Мендоса",
+      "he": "מנדוסה",
+      "ja": "メンドーサ",
+      "zh": "门多萨",
+      "hy": "Մենդոսա",
+      "ko": "멘도사",
+      "uk": "Мендоса",
+      "ka": "მენდოსა",
+      "fa": "مندوزا",
+      "ar": "ميندوزا",
+      "be": "Мендоса",
+      "el": "Μεντόσα",
+      "ur": "مندوسا، ارجنٹائن",
+      "hi": "मेन्दोसा"
+    },
+    "country": "AR",
+    "names": {
+      "local": "Mendoza light rail"
+    },
+    "aliases": [],
+    "center": [
+      -68.8317,
+      -32.90313
+    ],
+    "modes": [
+      "light_rail"
+    ],
+    "colors": [
+      "#ff0000"
+    ],
+    "operators": [
+      "Sociedad de Transporte Mendoza"
+    ],
+    "counts": {
+      "lines": 1,
+      "stations": 25,
+      "interchanges": 0,
+      "services": 2
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": false,
+          "text": "The OpenStreetMap subway validator reports 12 problem(s) in the source data"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "1 of 1 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "25 of 25 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 1
+    }
+  },
+  {
+    "id": "naha",
+    "city": {
+      "local": "那覇市",
+      "en": "Naha",
+      "ru": "Наха",
+      "ar": "ناها، أوكيناوا",
+      "be": "Наха",
+      "el": "Νάχα",
+      "fa": "ناها",
+      "hi": "नाहा",
+      "hy": "Նահա",
+      "ka": "ნაჰა",
+      "ko": "나하시",
+      "uk": "Наха",
+      "ur": "ناہا",
+      "zh": "那霸市",
+      "he": "נהה"
+    },
+    "country": "JP",
+    "names": {
+      "local": "Naha monorail"
+    },
+    "aliases": [],
+    "center": [
+      127.69731,
+      26.21876
+    ],
+    "modes": [
+      "monorail"
+    ],
+    "colors": [
+      "#e70f3f"
+    ],
+    "operators": [
+      "Okinawa Urban Monorail, Inc."
+    ],
+    "counts": {
+      "lines": 1,
+      "stations": 19,
+      "interchanges": 0,
+      "services": 2
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "1 of 1 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "13 of 19 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 1
+    }
+  },
+  {
+    "id": "natal",
+    "city": {
+      "local": "Natal",
+      "en": "Natal",
+      "kk": "Натал",
+      "ar": "ناتال",
+      "be": "Натал",
+      "el": "Νατάλ",
+      "fa": "ناتال",
+      "he": "נאטאל",
+      "hi": "नेटाल",
+      "ja": "ナタール",
+      "ka": "ნატალი",
+      "ko": "나타우",
+      "ru": "Натал",
+      "uk": "Натал",
+      "ur": "ناتال، شمالی ریو گرانڈی",
+      "zh": "纳塔尔",
+      "hy": "Նատալ"
+    },
+    "country": "BR",
+    "names": {
+      "local": "Natal light rail"
+    },
+    "aliases": [],
+    "center": [
+      -35.26635,
+      -5.80143
+    ],
+    "modes": [
+      "light_rail"
+    ],
+    "colors": [
+      "#0000ff"
+    ],
+    "operators": [
+      "CBTU"
+    ],
+    "counts": {
+      "lines": 2,
+      "stations": 27,
+      "interchanges": 2,
+      "services": 4
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "2 of 2 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "24 of 27 stations have no step-free access information.",
+        "1 transfer(s) are inferred from matching names and distance, not mapped."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 2
+    }
+  },
+  {
+    "id": "newcastle-upon-tyne",
+    "city": {
+      "local": "Newcastle upon Tyne",
+      "en": "Newcastle upon Tyne",
+      "ja": "ニューカッスル・アポン・タイン",
+      "ar": "نيوكاسل أبون تاين",
+      "be": "Ньюкасл-эпон-Тайн",
+      "el": "Νιούκασλ",
+      "fa": "نیوکاسل آپون تاین",
+      "he": "ניוקאסל",
+      "hi": "न्यूकैसल अपॉन टाइन नोड",
+      "hy": "Նյուքասլ ափոն Թայն",
+      "ka": "ნიუკასლ-აპონ-ტაინი",
+      "kk": "Ньюкасл-апон-Тайн",
+      "ko": "뉴캐슬어폰타인",
+      "ru": "Ньюкасл-апон-Тайн",
+      "uk": "Ньюкасл-апон-Тайн",
+      "ur": "نیوکاسل اپون ٹائن",
+      "zh": "泰恩河畔纽卡斯尔"
+    },
+    "country": "GB",
+    "names": {
+      "local": "Newcastle upon Tyne light rail"
+    },
+    "aliases": [],
+    "center": [
+      -1.5234,
+      54.98184
+    ],
+    "modes": [
+      "light_rail"
+    ],
+    "colors": [
+      "#009933",
+      "#d39f06"
+    ],
+    "operators": [
+      "Nexus"
+    ],
+    "counts": {
+      "lines": 2,
+      "stations": 60,
+      "interchanges": 12,
+      "services": 4
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "2 of 2 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "29 of 60 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 2
+    }
+  },
+  {
+    "id": "orlando",
+    "city": {
+      "local": "Orlando",
+      "en": "Orlando",
+      "he": "אורלנדו",
+      "ar": "أورلاندو",
+      "ka": "ორლანდო",
+      "ru": "Орландо",
+      "ja": "オーランド",
+      "el": "Ορλάντο",
+      "zh": "奥兰多",
+      "uk": "Орландо",
+      "be": "Арланда",
+      "fa": "اورلندو",
+      "kk": "Орландо",
+      "hy": "Օռլանդո",
+      "hi": "ऑरलैंडो",
+      "ko": "올랜도",
+      "ur": "اورلینڈو"
+    },
+    "country": "US",
+    "names": {
+      "local": "Orlando monorail"
+    },
+    "aliases": [],
+    "center": [
+      -81.3077,
+      28.42922
+    ],
+    "modes": [
+      "monorail"
+    ],
+    "colors": [
+      "#205c74",
+      "#595959"
+    ],
+    "operators": [
+      "Orlando International Airport"
+    ],
+    "counts": {
+      "lines": 5,
+      "stations": 10,
+      "interchanges": 1,
+      "services": 10
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "5 of 5 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "10 of 10 stations have no step-free access information.",
+        "5 transfer(s) are inferred from matching names and distance, not mapped."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 5
+    }
+  },
+  {
+    "id": "palma",
+    "city": {
+      "local": "Palma de Mallorca",
+      "en": "Palma",
+      "ar": "ميورقة",
+      "ru": "Пальма",
+      "zh": "帕尔马",
+      "ka": "პალმა",
+      "uk": "Пальма",
+      "bg": "Палма де Майорка",
+      "cs": "Palma de Mallorca",
+      "el": "Πάλμα ντε Μαγιόρκα",
+      "fa": "پالما د مایورکا",
+      "he": "פלמה דה מיורקה",
+      "hi": "पाल्मा",
+      "hy": "Պալմա դե Մալյորկա",
+      "id": "Palma de Mallorca",
+      "it": "Palma di Maiorca",
+      "ja": "パルマ・デ・マヨルカ",
+      "kk": "Пальма-де-Майорка",
+      "ko": "팔마데마요르카",
+      "pt": "Palma de Maiorca",
+      "sv": "Palma de Mallorca",
+      "tr": "Palma de Mallorca"
+    },
+    "country": "ES",
+    "names": {
+      "local": "Palma light rail"
+    },
+    "aliases": [],
+    "center": [
+      2.67526,
+      39.60406
+    ],
+    "modes": [
+      "light_rail"
+    ],
+    "colors": [
+      "#f1b03e",
+      "#e93324"
+    ],
+    "operators": [
+      "Serveis Ferroviaris de Mallorca"
+    ],
+    "counts": {
+      "lines": 2,
+      "stations": 17,
+      "interchanges": 3,
+      "services": 4
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "2 of 2 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "14 of 17 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 2
+    }
+  },
+  {
+    "id": "port-elizabeth-and-east-london",
+    "city": {
+      "local": "Eastern Cape",
+      "en": "Port Elizabeth and East London",
+      "id": "Tanjung Timur",
+      "ar": "كيب الشرقية",
+      "bg": "Източен Кейп",
+      "cs": "Východní Kapsko",
+      "de": "Ostkap",
+      "el": "Ανατολικότερο Ακρωτήριο",
+      "es": "Provincia Oriental del Cabo",
+      "fa": "کیپ شرقی",
+      "fr": "Cap-Oriental",
+      "he": "הכף המזרחי",
+      "hi": "पूर्वी केप प्रान्त",
+      "hy": "Արևելյան Կապ",
+      "it": "provincia del Capo Orientale",
+      "ja": "東ケープ州",
+      "ka": "აღმოსავლეთი კაპლანდი",
+      "ko": "이스턴케이프주",
+      "nl": "Oost-Kaap",
+      "pl": "Prowincja Przylądkowa Wschodnia",
+      "pt": "Cabo Oriental",
+      "ru": "Восточно-Капская провинция",
+      "sv": "Östra Kapprovinsen",
+      "tr": "Doğu Kap",
+      "uk": "Східнокапська провінція",
+      "zh": "東開普省"
+    },
+    "country": "ZA",
+    "names": {
+      "local": "Port Elizabeth and East London suburban rail"
+    },
+    "aliases": [],
+    "center": [
+      26.99854,
+      -33.27933
+    ],
+    "modes": [
+      "commuter"
+    ],
+    "colors": [
+      "#f58220",
+      "#f9cc3e"
+    ],
+    "operators": [
+      "Metrorail"
+    ],
+    "counts": {
+      "lines": 2,
+      "stations": 28,
+      "interchanges": 0,
+      "services": 4
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "2 of 2 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "27 of 28 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 2
+    }
+  },
+  {
+    "id": "port-louis",
+    "city": {
+      "local": "Port Louis",
+      "en": "Port Louis",
+      "fr": "Port-Louis",
+      "zh": "路易港",
+      "el": "Πορ-Λουί",
+      "ru": "Порт-Луи",
+      "uk": "Порт-Луї",
+      "ar": "بورت لويس",
+      "bg": "Порт Луи",
+      "fa": "پورتلوئیس",
+      "he": "פור לואי",
+      "hi": "पोर्ट लुई",
+      "hy": "Պորտ Լուի",
+      "ja": "ポートルイス",
+      "ka": "პორტ-ლუი",
+      "kk": "Порт-Луи",
+      "ko": "포트루이스"
+    },
+    "country": "MU",
+    "names": {
+      "local": "Port Louis light rail"
+    },
+    "aliases": [],
+    "center": [
+      57.48947,
+      -20.25016
+    ],
+    "modes": [
+      "light_rail"
+    ],
+    "colors": [
+      "#f44f0d"
+    ],
+    "operators": [
+      "Metro Express Ltd"
+    ],
+    "counts": {
+      "lines": 1,
+      "stations": 22,
+      "interchanges": 0,
+      "services": 4
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "2 of 2 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "21 of 22 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 1
+    }
+  },
+  {
+    "id": "porto",
+    "city": {
+      "local": "Porto",
+      "en": "Porto",
+      "he": "פורטו",
+      "es": "Oporto",
+      "bg": "Порто",
+      "fa": "پورتو",
+      "ka": "პორტუ",
+      "kk": "Порту",
+      "ko": "포르투",
+      "ru": "Порту",
+      "uk": "Порту",
+      "ja": "ポルト",
+      "ar": "بورتو",
+      "zh": "波爾圖",
+      "el": "Πόρτο",
+      "hy": "Պորտու",
+      "hi": "पोर्टो"
+    },
+    "country": "PT",
+    "names": {
+      "local": "Porto light rail"
+    },
+    "aliases": [],
+    "center": [
+      -8.63938,
+      41.20767
+    ],
+    "modes": [
+      "light_rail"
+    ],
+    "colors": [
+      "#3caeef",
+      "#e62621",
+      "#8bc63e",
+      "#f9c212",
+      "#937bb8",
+      "#f68b1f"
+    ],
+    "operators": [
+      "ViaPorto"
+    ],
+    "counts": {
+      "lines": 6,
+      "stations": 85,
+      "interchanges": 28,
+      "services": 20
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "6 of 6 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "3 of 85 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 6
+    }
+  },
+  {
+    "id": "sacramento",
+    "city": {
+      "local": "Sacramento",
+      "en": "Sacramento",
+      "kk": "Сакраменто",
+      "ja": "サクラメント",
+      "bg": "Сакраменто",
+      "ru": "Сакраменто",
+      "uk": "Сакраменто",
+      "zh": "沙加緬度",
+      "ar": "ساكرامنتو",
+      "el": "Σακραμέντο",
+      "fa": "ساکرامنتو",
+      "he": "סקרמנטו",
+      "hi": "सैक्रामेण्टो",
+      "hy": "Սակրամենտո",
+      "ka": "საკრამენტო",
+      "ko": "새크라멘토"
+    },
+    "country": "US",
+    "names": {
+      "local": "Sacramento light rail"
+    },
+    "aliases": [],
+    "center": [
+      -121.42502,
+      38.57252
+    ],
+    "modes": [
+      "light_rail"
+    ],
+    "colors": [
+      "#002666",
+      "#ffba00",
+      "#006633"
+    ],
+    "operators": [
+      "Sacramento Regional Transit"
+    ],
+    "counts": {
+      "lines": 3,
+      "stations": 56,
+      "interchanges": 7,
+      "services": 6
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "3 of 3 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "40 of 56 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 3
+    }
+  },
+  {
+    "id": "seville",
+    "city": {
+      "local": "Sevilla",
+      "en": "Seville",
+      "bg": "Севиля",
+      "el": "Σεβίλλη",
+      "hi": "सेबिया",
+      "it": "Siviglia",
+      "he": "סביליה",
+      "ka": "სევილია",
+      "kk": "Севилья",
+      "ko": "세비야",
+      "ru": "Севилья",
+      "uk": "Севілья",
+      "pt": "Sevilha",
+      "nl": "Sevilla",
+      "sv": "Sevilla",
+      "de": "Sevilla",
+      "ar": "إشبيلية",
+      "fr": "Séville",
+      "pl": "Sewilla",
+      "cs": "Sevilla",
+      "tr": "Sevilla",
+      "ja": "セビリア",
+      "zh": "塞维利亚",
+      "hy": "Սևիլյա",
+      "id": "Sevilla",
+      "fa": "سبیا"
+    },
+    "country": "ES",
+    "names": {
+      "local": "Seville Metro"
+    },
+    "aliases": [],
+    "center": [
+      -5.97985,
+      37.36528
+    ],
+    "modes": [
+      "metro"
+    ],
+    "colors": [
+      "#008000"
+    ],
+    "operators": [
+      "Metro de Sevilla"
+    ],
+    "counts": {
+      "lines": 1,
+      "stations": 21,
+      "interchanges": 0,
+      "services": 2
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "1 of 1 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "4 of 21 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": true,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 1
+    }
+  },
+  {
+    "id": "sobral",
+    "city": {
+      "local": "Sobral",
+      "en": "Sobral",
+      "kk": "Собрал",
+      "ru": "Собрал",
+      "ja": "ソブラル",
+      "zh": "索布拉尔",
+      "el": "Σομπράλ",
+      "ka": "სობრალი",
+      "uk": "Собрал",
+      "fa": "سوبرا"
+    },
+    "country": "BR",
+    "names": {
+      "local": "Sobral light rail"
+    },
+    "aliases": [],
+    "center": [
+      -40.3525,
+      -3.68155
+    ],
+    "modes": [
+      "light_rail"
+    ],
+    "colors": [
+      "#0000ff",
+      "#ff0000"
+    ],
+    "operators": [
+      "Metrô de Sobral"
+    ],
+    "counts": {
+      "lines": 2,
+      "stations": 12,
+      "interchanges": 1,
+      "services": 4
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "2 of 2 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "10 of 12 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 2
+    }
+  },
+  {
+    "id": "tunis",
+    "city": {
+      "local": "تونس",
+      "en": "Tunis",
+      "hi": "ट्यूनिस",
+      "ko": "튀니스",
+      "tr": "Tunus",
+      "zh": "突尼斯市",
+      "kk": "Тунис",
+      "it": "Tunisi",
+      "he": "תוניס",
+      "hy": "Թունիս",
+      "ka": "ტუნისი",
+      "ru": "Тунис",
+      "pt": "Tunes",
+      "es": "Túnez",
+      "fa": "تونس",
+      "uk": "Туніс",
+      "ja": "チュニス",
+      "el": "Τύνιδα"
+    },
+    "country": "TN",
+    "names": {
+      "local": "Tunis light rail"
+    },
+    "aliases": [],
+    "center": [
+      10.196,
+      36.80717
+    ],
+    "modes": [
+      "light_rail"
+    ],
+    "colors": [
+      "#a6dfe6",
+      "#008000",
+      "#006b83",
+      "#ffb733",
+      "#e70000",
+      "#652c90",
+      "#0000ff"
+    ],
+    "operators": [
+      "نقل تونس",
+      "شركة النقل بتونس",
+      "المترو الخفيف لمدينة تونس"
+    ],
+    "counts": {
+      "lines": 7,
+      "stations": 82,
+      "interchanges": 17,
+      "services": 14
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "7 of 7 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "47 station(s) have no English or romanised name in the source.",
+        "73 of 82 stations have no step-free access information.",
+        "1 transfer(s) are inferred from matching names and distance, not mapped."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 7
+    }
+  },
+  {
+    "id": "volgograd",
+    "city": {
+      "local": "Волгоград",
+      "en": "Volgograd",
+      "pl": "Wołgograd",
+      "pt": "Volgogrado",
+      "uk": "Волгоград",
+      "zh": "伏尔加格勒",
+      "hy": "Վոլգոգրադ",
+      "es": "Volgogrado",
+      "he": "וולגוגרד",
+      "de": "Wolgograd",
+      "ar": "فولغوغراد",
+      "el": "Βόλγκογκραντ",
+      "fa": "ولگاگراد",
+      "hi": "वोल्गोग्राद",
+      "ja": "ヴォルゴグラード",
+      "ka": "ვოლგოგრადი",
+      "kk": "Волгоград",
+      "ko": "볼고그라드"
+    },
+    "country": "RU",
+    "names": {
+      "local": "Volgograd light rail"
+    },
+    "aliases": [],
+    "center": [
+      44.54542,
+      48.74229
+    ],
+    "modes": [
+      "light_rail"
+    ],
+    "colors": [
+      "#ff0000"
+    ],
+    "operators": [
+      "АО «Электротранспорт плюс»"
+    ],
+    "counts": {
+      "lines": 2,
+      "stations": 22,
+      "interchanges": 18,
+      "services": 4
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "2 of 2 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed.",
+        "16 station(s) have no English or romanised name in the source.",
+        "14 of 22 stations have no step-free access information."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 2
+    }
+  },
+  {
+    "id": "waterloo",
+    "city": {
+      "local": "Waterloo",
+      "en": "Waterloo",
+      "uk": "Ватерлоо",
+      "zh": "滑鐵盧",
+      "ar": "واترلو",
+      "ja": "ウォータールー",
+      "ru": "Уотерлу",
+      "hi": "वाटरलू",
+      "fa": "واترلو",
+      "el": "Γουοτερλού",
+      "hy": "Վաթերլու",
+      "ko": "워털루 (온타리오 주)",
+      "he": "ווטרלו (אונטריו)"
+    },
+    "country": "CA",
+    "names": {
+      "local": "Waterloo light rail"
+    },
+    "aliases": [],
+    "center": [
+      -80.50383,
+      43.45705
+    ],
+    "modes": [
+      "light_rail"
+    ],
+    "colors": [
+      "#244895"
+    ],
+    "operators": [
+      "Grand River Transit"
+    ],
+    "counts": {
+      "lines": 1,
+      "stations": 19,
+      "interchanges": 0,
+      "services": 2
+    },
+    "coverage": {
+      "status": "automatic",
+      "checks": [
+        {
+          "id": "topology",
+          "ok": true,
+          "text": "Passes the OpenStreetMap subway validator"
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "text": "1 of 1 expected lines found in the source"
+        }
+      ],
+      "gaps": [
+        "Public sample: running times are estimated; operator timetables and external audit records are not distributed."
+      ],
+      "updated": "2026-12-24"
+    },
+    "publishedTimes": 0,
+    "hasMetro": false,
+    "updated": "2026-12-24",
+    "evidence": {
+      "official": 0,
+      "crossChecked": 0,
+      "automatic": 1
+    }
+  }
+]

@@ -1,0 +1,23 @@
+# docker compose up -d --build     The site answers on http://127.0.0.1:8787, for a reverse proxy on the same machine.
+services:
+  nox-metro:
+    build: { context: ., args: { NOX_COMMIT: "${NOX_COMMIT:-}" } }
+    image: nox-metro:${NOX_TAG:-latest}
+    container_name: nox-metro
+    restart: unless-stopped
+    init: true
+    ports: ["127.0.0.1:${NOX_PORT:-8787}:8787"]
+    environment:
+      NOX_PUBLIC_URL: ${NOX_PUBLIC_URL:-}
+      # Set to 1 once a proxy terminates HTTPS in front of the container.
+      NOX_TRUST_PROXY: ${NOX_TRUST_PROXY:-0}
+    volumes: ["nox-metro-data:/data"]
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 400m
+    pids_limit: 100
+    logging: { driver: json-file, options: { max-size: 5m, max-file: "3" } }
+volumes:
+  nox-metro-data:
